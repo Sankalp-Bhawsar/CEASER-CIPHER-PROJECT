@@ -1,0 +1,379 @@
+
+/* =================================
+   1. GLOBAL RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   2. BODY STYLING
+================================= */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #0f172a;
+    color: #ffffff;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+/* =================================
+   3. MAIN CONTAINER
+================================= */
+
+.container {
+    width: 100%;
+    max-width: 600px;
+
+    background: #1e293b;
+
+    padding: 30px;
+
+    border-radius: 16px;
+
+    border: 1px solid #334155;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =================================
+   4. HEADER SECTION
+================================= */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+
+/* =================================
+   5. INPUT SECTIONS
+================================= */
+
+.input-section,
+.shift-section,
+.operation-section,
+.output-section {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+    font-size: 14px;
+
+    color: #e2e8f0;
+}
+
+
+/* =================================
+   6. INPUT FIELDS
+================================= */
+
+textarea,
+input,
+select {
+    width: 100%;
+
+    padding: 12px;
+
+    background: #0f172a;
+    color: #ffffff;
+
+    border: 1px solid #475569;
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: border 0.3s;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+textarea::placeholder {
+    color: #64748b;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #38bdf8;
+}
+
+
+/* =================================
+   7. BUTTON SECTION
+================================= */
+
+.button-section {
+    display: flex;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   8. BUTTON DESIGN
+================================= */
+
+button {
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #0284c7;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+
+/* =================================
+   9. CLEAR BUTTON
+================================= */
+
+#clearBtn {
+    background: #475569;
+}
+
+#clearBtn:hover {
+    background: #334155;
+}
+
+
+/* =================================
+   10. COPY BUTTON
+================================= */
+
+#copyBtn {
+    background: #059669;
+    width: 100%;
+}
+
+#copyBtn:hover {
+    background: #047857;
+}
+
+
+/* =================================
+   11. PROCESS BUTTON
+================================= */
+
+#processBtn {
+    flex: 1;
+}
+
+
+/* =================================
+   12. OUTPUT SECTION
+================================= */
+
+.output-section textarea {
+    margin-bottom: 12px;
+
+    border-color: #059669;
+}
+
+
+/* =================================
+   13. STATUS MESSAGE
+================================= */
+
+#statusMessage {
+    margin-top: 15px;
+
+    font-size: 13px;
+    text-align: center;
+
+    color: #38bdf8;
+}
+
+
+/* =================================
+   14. FOOTER
+================================= */
+
+.footer {
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+
+/* =================================
+   15. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+        align-items: flex-start;
+    }
+
+    .container {
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .button-section {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
+/* Professional UI Upgrade */
+
+body {
+    background: linear-gradient(135deg, #0f172a, #312e81);
+}
+
+.container {
+    border: 1px solid #475569;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+/* Result Box Styling */
+
+#outputText {
+    transition: all 0.4s ease;
+}
+
+#outputText:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 12px rgba(16, 185, 129, 0.4);
+}
+/* Result Animation */
+
+@keyframes resultPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.result-animate {
+    animation: resultPop 0.5s ease;
+}
+/* Light Mode Theme */
+
+body.light-mode {
+    background: linear-gradient(135deg, #e0f2fe, #c7d2fe);
+    color: #1e293b;
+}
+
+body.light-mode .container {
+    background: #ffffff;
+    color: #1e293b;
+    border-color: #cbd5e1;
+}
+
+body.light-mode textarea,
+body.light-mode input,
+body.light-mode select {
+    background: #f1f5f9;
+    color: #1e293b;
+    border-color: #cbd5e1;
+}
+
+body.light-mode label {
+    color: #1e293b;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    textarea {
+        min-height: 120px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}

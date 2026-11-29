@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A simple Caesar Cipher encryption and decryption tool.">
+
+    <title>Caesar Cipher Tool</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+
+    <!-- Main Application -->
+    <main class="container">
+
+        <!-- Header Section -->
+        <header class="header">
+    <h1>Caesar Cipher Tool</h1>
+    <button id="themeToggle">🌙 Dark / Light Mode</button>
+        </header>
+
+        <!-- Cipher Form -->
+        <section class="cipher-tool">
+
+            <!-- Input Section -->
+            <div class="input-section">
+
+                <label for="inputText">Enter Your Message</label>
+
+                <textarea
+                    id="inputText"
+                    placeholder="Type your message here..."
+                    rows="5"
+                ></textarea>
+
+            </div>
+
+            <!-- Shift Value -->
+            <div class="shift-section">
+
+                <label for="shift">Shift Value</label>
+
+                <input
+                    type="number"
+                    id="shift"
+                    min="0"
+                    max="25"
+                    value="3"
+                >
+
+            </div>
+
+            <!-- Operation Selection -->
+            <div class="operation-section">
+
+                <label for="operation">Select Operation</label>
+
+                <select id="operation">
+                    <option value="encrypt">Encrypt</option>
+                    <option value="decrypt">Decrypt</option>
+                </select>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-section">
+
+                <button type="button" id="processBtn">
+                    Process Text
+                </button>
+
+                <button type="button" id="clearBtn">
+                    Clear
+                </button>
+
+            </div>
+
+            <!-- Output Section -->
+            <div class="output-section">
+
+                <label for="outputText">Result</label>
+
+                <textarea
+                    id="outputText"
+                    placeholder="Your result will appear here..."
+                    rows="5"
+                    readonly
+                ></textarea>
+
+                <button type="button" id="copyBtn">
+                    Copy Result
+                </button>
+
+            </div>
+
+            <!-- Status Message -->
+            <p id="statusMessage" aria-live="polite"></p>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Caesar Cipher Tool | Built with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
